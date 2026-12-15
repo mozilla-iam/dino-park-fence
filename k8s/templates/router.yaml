@@ -78,7 +78,7 @@ spec:
           name: nginx-router
       containers:
       - name: nginx-router
-        image: nginx:1.20
+        image: {{ .Values.nginx_image }}
         ports:
         - name: http
           containerPort: 80

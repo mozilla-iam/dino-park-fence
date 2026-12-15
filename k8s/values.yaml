@@ -14,3 +14,5 @@ settings:
   dino_park__fossil__upload_endpoint: "http://dino-park-fossil-service:80/internal/"
   dino_park__lookout__internal_update_enabled: "true"
   dino_park__lookout__internal_update_endpoint: "http://dino-park-lookout-service:80/internal/update"
+
+nginx_image: nginx:1.30.7-alpine
